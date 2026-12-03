@@ -287,12 +287,12 @@ const projects: Project[] = [
 
 // ideas: learning programming in the age of AI, writing C++ for Android, UBC CS-related courses review
 const blogs: Blog[] = [
-  // {
-  //   name: 'Brain dump on early career niche',
-  //   description: 'To specialize or not to specialize',
-  //   date: 'In progress...',
-  //   link: '/blogs/early-career-niche',
-  // },
+  {
+    name: 'Finding an early career niche',
+    description: 'To specialize or not to specialize',
+    date: 'December 3, 2026',
+    link: '/blogs/early-career-niche',
+  },
   {
     name: 'How to write a great resume',
     description:
