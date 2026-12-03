@@ -88,9 +88,10 @@ const about: AboutInfo = {
   ],
   outsideWork: [
     'Currently learning Mandarin Chinese (mainly conversationally)',
-    "I play the piano; you'll catch me mostly playing pieces by Beethoven, Chopin, Liszt, Rachmaninoff, etc.",
+    "I play the piano; you'll catch me mostly playing classical pieces or C-drama OSTs",
     "I'm an athletic polymath; I play badminton, snowboard, spikeball, swim, lift weights, etc.",
     'I used to be a competitive swimmer (aka swammer)',
+    'I studied biomedical engineering, computer science, and business',
   ],
 }
 
@@ -98,9 +99,9 @@ const experiences: Experience[] = [
   {
     companyLink: 'https://www.toolsforhumanity.com/',
     company: 'Tools for Humanity',
-    role: 'Software Engineer',
+    role: 'Senior Software Engineer',
     date: 'Jan 2026 - Present',
-    description: 'Platform and Android Engineering',
+    description: 'Mobile Engineering and Self-Custodial Identity',
     stack: [
       'Kotlin',
       'Jetpack Compose',
@@ -110,6 +111,8 @@ const experiences: Experience[] = [
       'Rust',
       'GitHub Actions',
       'Datadog',
+      'Paparazzi',
+      'Gradle',
     ],
   },
   {
@@ -117,7 +120,7 @@ const experiences: Experience[] = [
     company: 'Dialpad',
     role: 'Software Engineer Co-op',
     date: 'Jan 2025 - Dec 2025',
-    description: 'Analytics and Android Engineering',
+    description: 'Analytics and Mobile Engineering',
     stack: [
       'Kotlin',
       'Swift',
@@ -181,7 +184,7 @@ const experiences: Experience[] = [
     company: 'Avanti',
     role: 'Software Developer Co-op',
     date: 'Sep 2023 - Apr 2024',
-    description: 'Human Capital Management (HCM)',
+    description: 'Human Capital Management',
     stack: [
       'Kotlin',
       'Jetpack Compose',
@@ -208,8 +211,7 @@ const experiences: Experience[] = [
 const projects: Project[] = [
   {
     name: 'Quick Maths',
-    description:
-      'A handwritten math minigame for Android and Android Automotive OS',
+    description: 'A handwritten math minigame for Android',
     stack: [
       'Kotlin',
       'C++',
@@ -219,8 +221,10 @@ const projects: Project[] = [
       'JNI',
       'ML Kit',
       'Google Oboe',
+      'Perfetto',
       'Google Play Console',
     ],
+    github: 'https://github.com/jaidensiu/quick-maths',
     livePreview: 'https://groups.google.com/g/quick-maths-closed-testers',
   },
   {
@@ -239,6 +243,7 @@ const projects: Project[] = [
       'Figma',
     ],
     github: 'https://github.com/jaidensiu/red-squid-dead-squid',
+    livePreview: 'https://devpost.com/software/red-squid-dead-squid',
   },
   {
     name: 'Eggpedia - Kotlin Multiplatform Contest 2025',
