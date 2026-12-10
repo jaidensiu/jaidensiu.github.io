@@ -101,7 +101,7 @@ const experiences: Experience[] = [
     company: 'Tools for Humanity',
     role: 'Senior Software Engineer',
     date: 'Jan 2026 - Present',
-    description: 'Mobile Engineering and Self-Custodial Identity',
+    description: '',
     stack: [
       'Kotlin',
       'Jetpack Compose',
@@ -120,7 +120,7 @@ const experiences: Experience[] = [
     company: 'Dialpad',
     role: 'Software Engineer Co-op',
     date: 'Jan 2025 - Dec 2025',
-    description: 'Analytics and Mobile Engineering',
+    description: '',
     stack: [
       'Kotlin',
       'Swift',
@@ -146,7 +146,7 @@ const experiences: Experience[] = [
     company: 'Intuit',
     role: 'Software Engineer Co-op',
     date: 'Sep 2024 - Dec 2024',
-    description: 'Server-Driven UI and Design Systems',
+    description: '',
     stack: [
       'Kotlin',
       'Swift',
@@ -166,7 +166,7 @@ const experiences: Experience[] = [
     company: 'FORM',
     role: 'Software Developer Co-op',
     date: 'May 2024 - Aug 2024',
-    description: 'Device Connectivity and Android Development',
+    description: '',
     stack: [
       'Kotlin',
       'Jetpack Compose',
@@ -203,7 +203,7 @@ const experiences: Experience[] = [
     company: 'Global Relay',
     role: 'Software Development Engineer in Test Co-op',
     date: 'May 2023 - Aug 2023',
-    description: 'Test Automation Infrastructure',
+    description: '',
     stack: ['Kotlin', 'Java', 'Espresso', 'JUnit', 'Jenkins', 'Docker'],
   },
 ]
