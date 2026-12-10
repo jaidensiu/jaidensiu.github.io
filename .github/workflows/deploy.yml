@@ -106,13 +106,7 @@ jobs:
             exit 1
           fi
 
-      - name: Pull Vercel project settings
-        run: npx --yes "$VERCEL_CLI" pull --yes --environment=production --token="$VERCEL_TOKEN"
-
-      - name: Build
-        run: npx --yes "$VERCEL_CLI" build --prod --token="$VERCEL_TOKEN"
-
       - name: Deploy to Vercel
         run: |
-          url=$(npx --yes "$VERCEL_CLI" deploy --prebuilt --prod --token="$VERCEL_TOKEN")
+          url=$(npx --yes "$VERCEL_CLI" deploy --yes --prod)
           echo "Deployed: $url" >> "$GITHUB_STEP_SUMMARY"
