@@ -71,7 +71,7 @@ const header: HeaderInfo = {
 const home: HomeInfo = {
   photo: homepic,
   name: 'Jaiden',
-  role: 'Engineering @ Tools for Humanity',
+  role: 'Android Software Engineer @ Tools for Humanity',
   description: 'Hi there, welcome to my website!',
   contact: {
     // resume: '/resume',
@@ -209,6 +209,20 @@ const experiences: Experience[] = [
 ]
 
 const projects: Project[] = [
+  {
+    name: 'Notesimple',
+    description:
+      'A local-first app for handwritten notes and PDF annotation on Android and iOS',
+    stack: [
+      'Kotlin Multiplatform',
+      'Compose Multiplatform',
+      'Coroutines/Flows',
+      'Rust',
+      'SQLite',
+      'PDFium',
+    ],
+    github: 'https://github.com/jaidensiu/notesimple',
+  },
   {
     name: 'Quick Maths',
     description: 'A handwritten math minigame for Android',
